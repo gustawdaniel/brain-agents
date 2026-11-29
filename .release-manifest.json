@@ -1,0 +1,77 @@
+{
+  "target": "agents",
+  "repo": "gustawdaniel/brain-agents",
+  "monorepo_sha": "ec6ed2868ae21807a02cbfa4caf8e3050d6ae2cd",
+  "monorepo_tag": "v2026.11.15",
+  "monorepo_ref": "v2026.11.15",
+  "timestamp": "2026-11-29T09:12:52.467587+00:00",
+  "files_count": 13,
+  "total_size_bytes": 52247,
+  "files": [
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 1794,
+      "sha256": "e5bb671e2c220f3409dd82c30f49255eba3d1596142011e1adc5d23ec083d350"
+    },
+    {
+      "path": "LICENSE",
+      "size": 3077,
+      "sha256": "77e22acd975dbe5dc5c3b48d6bd84d0262971c139463e1f848203e67d8e86b1f"
+    },
+    {
+      "path": "README.md",
+      "size": 5099,
+      "sha256": "3c9816df4c6bb77c1d5cc6c1726709017255fe1e4a02685322370b05b2822793"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 861,
+      "sha256": "1f5d5b6fc6e469ef70ad958767e44284b8520ac8ad4e34c151b34e1557d756e1"
+    },
+    {
+      "path": "atuin-otlp-forwarder.py",
+      "size": 7310,
+      "sha256": "1f5a296416f8a4dbbba7fcdd9609fd7de153a4c83ddd94e18c391d20ac724e4b"
+    },
+    {
+      "path": "build-bundle.sh",
+      "size": 3373,
+      "sha256": "c4e5a89cf088d945838a9ce3816af05a1f1165437cfe5b22760b9e8b8001c59a"
+    },
+    {
+      "path": "bundle/install.sh",
+      "size": 3624,
+      "sha256": "47dfcffbe4df533ee0a1b2ffe45756b0577baf618c498df30830a3d06310ab70"
+    },
+    {
+      "path": "bundle/sync-goose.py",
+      "size": 4779,
+      "sha256": "f8b6d61cf83e7c49e08a78cd3454100e5744232fe8c83ee9ef639f9ce81b89e1"
+    },
+    {
+      "path": "bundle/lib/install-atuin.sh",
+      "size": 3129,
+      "sha256": "1f3f918f598be8a984634852b0e7ec8fa377644e8e1faea6c29e162643349ab6"
+    },
+    {
+      "path": "bundle/lib/install-browser-sync.sh",
+      "size": 4006,
+      "sha256": "ee3c7d6e372c385923de6a06db4515e7eccc7e998bf17d72200d8c372dcadec9"
+    },
+    {
+      "path": "bundle/lib/install-keylogger.sh",
+      "size": 9255,
+      "sha256": "2f9f22157e016d9bba109d11918b53d36ec700ae1bde11e09d3c085f07f049a1"
+    },
+    {
+      "path": "bundle/lib/install-window-tracker.sh",
+      "size": 4407,
+      "sha256": "aa71583a2a953720eae07e49420686fb0e8af57c812c320bf7f05b966be244f4"
+    },
+    {
+      "path": ".github/workflows/release-assets.yml",
+      "size": 1533,
+      "sha256": "69f148e9c41fa55c38eaca0da550828a605261f217134ec15ba5c92287451dc3"
+    }
+  ]
+}
