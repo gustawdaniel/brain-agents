@@ -41,4 +41,4 @@ jobs:
           (cd out && sha256sum install.sh bundle.tar.gz > SHA256SUMS)
           ls -la out
       - name: Upload to release
-        run: gh release upload "$TAG" out/install.sh out/bundle.tar.gz out/SHA256SUMS --clobber
+        run: gh release upload "$TAG" out/install.sh out/bundle.tar.gz out/SHA256SUMS --clobber --repo "$GITHUB_REPOSITORY"
