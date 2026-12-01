@@ -1,12 +1,12 @@
 {
   "target": "agents",
   "repo": "gustawdaniel/brain-agents",
-  "monorepo_sha": "ec6ed2868ae21807a02cbfa4caf8e3050d6ae2cd",
-  "monorepo_tag": "v2026.11.15",
-  "monorepo_ref": "v2026.11.15",
-  "timestamp": "2026-11-29T09:12:52.467587+00:00",
+  "monorepo_sha": "796d1e8facfb7be255800296c30fc4b704f3b5d6",
+  "monorepo_tag": "v2026.12.1",
+  "monorepo_ref": "v2026.12.1",
+  "timestamp": "2026-12-01T12:20:13.337181+00:00",
   "files_count": 13,
-  "total_size_bytes": 52247,
+  "total_size_bytes": 53382,
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -30,8 +30,8 @@
     },
     {
       "path": "atuin-otlp-forwarder.py",
-      "size": 7310,
-      "sha256": "1f5a296416f8a4dbbba7fcdd9609fd7de153a4c83ddd94e18c391d20ac724e4b"
+      "size": 8135,
+      "sha256": "8934745594dd62a0e9cd1e743c35ace2689cceed63968475f04c8cad03c1eb54"
     },
     {
       "path": "build-bundle.sh",
@@ -55,8 +55,8 @@
     },
     {
       "path": "bundle/lib/install-browser-sync.sh",
-      "size": 4006,
-      "sha256": "ee3c7d6e372c385923de6a06db4515e7eccc7e998bf17d72200d8c372dcadec9"
+      "size": 4288,
+      "sha256": "94f17bdda7c56a87db7e5caed7a975c25511dca56fb1643d792e9d8f3c084768"
     },
     {
       "path": "bundle/lib/install-keylogger.sh",
@@ -70,8 +70,8 @@
     },
     {
       "path": ".github/workflows/release-assets.yml",
-      "size": 1533,
-      "sha256": "69f148e9c41fa55c38eaca0da550828a605261f217134ec15ba5c92287451dc3"
+      "size": 1561,
+      "sha256": "19998cf1c6a05eac31b8f3c507284f1e394c6237680d6f699c77688c15cfdeb9"
     }
   ]
 }

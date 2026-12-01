@@ -84,6 +84,8 @@ PLIST_EOF
 		launchctl load -w "${PLIST}"
 		echo "   agent launchd załadowany: com.brain.browser-sync (co 180 s)"
 	fi
+	echo "   ℹ️  Dla Safari na macOS: odczyt historii (~/Library/Safari/History.db) wymaga Pełnego dostępu do dysku (Full Disk Access)"
+	echo "      dla interpretera Pythona ($(command -v python3)) w: Ustawienia systemowe → Prywatność i ochrona → Pełny dostęp do dysku."
 else
 	UNIT_DIR="${HOME}/.config/systemd/user"
 	mkdir -p "${UNIT_DIR}"
